@@ -7,7 +7,7 @@ https://github.com/AaronLiang14/STOCKMO
 https://github.com/AaronLiang14/Wordle
 
 ### Languages and Tools
-[![My Skills](https://skillicons.dev/icons?i=ts,js,html,css,react,firebase,vite,postman)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,js,html,css,react,firebase,vite,postman,nuxt,vue)](https://skillicons.dev)
 
 
 
