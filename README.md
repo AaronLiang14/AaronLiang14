@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Welcome to my GitHub! I'm Aaron, a junior Front-End engineer. Feel free to explore two of my projects below. Your feedback is greatly appreciated!
+Welcome to my GitHub! I'm Aaron, a Front-End engineer. Feel free to explore two of my projects below. Your feedback is greatly appreciated!
 
 https://github.com/AaronLiang14/STOCKMO
 
